@@ -1,0 +1,657 @@
+{
+  "network": "hardhat",
+  "chainId": 31337,
+  "hardfork": "prague",
+  "regimes": [
+    {
+      "key": "capped",
+      "label": "Fixed cap, no burn (Bitcoin-style)",
+      "transferVolume": 2557448.4202140174,
+      "burnedFromTransfers": 0,
+      "burnRatePerVolume": 0,
+      "monthly": [
+        {
+          "month": 1,
+          "emittedThisMonth": 164400.11415525115,
+          "aprEmission": 0.1121225650977866,
+          "aprFees": 0.013640205260673206,
+          "supply": 100164400.11415525,
+          "burned": 0
+        },
+        {
+          "month": 2,
+          "emittedThisMonth": 164383.8787417554,
+          "aprEmission": 0.11211149237915793,
+          "aprFees": 0.013640205260673206,
+          "supply": 100328783.992897,
+          "burned": 0
+        },
+        {
+          "month": 3,
+          "emittedThisMonth": 164383.8787417555,
+          "aprEmission": 0.11211149237915798,
+          "aprFees": 0.013640205260673206,
+          "supply": 100493167.87163876,
+          "burned": 0
+        },
+        {
+          "month": 4,
+          "emittedThisMonth": 164383.87874175538,
+          "aprEmission": 0.1121114923791579,
+          "aprFees": 0.013640205260673206,
+          "supply": 100657551.75038052,
+          "burned": 0
+        },
+        {
+          "month": 5,
+          "emittedThisMonth": 164383.8787417555,
+          "aprEmission": 0.11211149237915798,
+          "aprFees": 0.013640205260673206,
+          "supply": 100821935.62912227,
+          "burned": 0
+        },
+        {
+          "month": 6,
+          "emittedThisMonth": 164383.8787417555,
+          "aprEmission": 0.11211149237915798,
+          "aprFees": 0.013640205260673206,
+          "supply": 100986319.50786403,
+          "burned": 0
+        },
+        {
+          "month": 7,
+          "emittedThisMonth": 13680.492135971552,
+          "aprEmission": 0.00933023604008388,
+          "aprFees": 0.013640205260673206,
+          "supply": 101000000,
+          "burned": 0
+        },
+        {
+          "month": 8,
+          "emittedThisMonth": 0,
+          "aprEmission": 0,
+          "aprFees": 0.013640205260673206,
+          "supply": 101000000,
+          "burned": 0
+        },
+        {
+          "month": 9,
+          "emittedThisMonth": 0,
+          "aprEmission": 0,
+          "aprFees": 0.013640205260673206,
+          "supply": 101000000,
+          "burned": 0
+        },
+        {
+          "month": 10,
+          "emittedThisMonth": 0,
+          "aprEmission": 0,
+          "aprFees": 0.013640205260673206,
+          "supply": 101000000,
+          "burned": 0
+        },
+        {
+          "month": 11,
+          "emittedThisMonth": 0,
+          "aprEmission": 0,
+          "aprFees": 0.013640205260673206,
+          "supply": 101000000,
+          "burned": 0
+        },
+        {
+          "month": 12,
+          "emittedThisMonth": 0,
+          "aprEmission": 0,
+          "aprFees": 0.013640205260673206,
+          "supply": 101000000,
+          "burned": 0
+        }
+      ],
+      "emitted12m": 1000000,
+      "totalStaked": 17595043.14,
+      "snapshotVotes": {
+        "against": 13185355.23588001,
+        "for": 29245232.154796116,
+        "quorum": 4040000
+      },
+      "supplyAfter": 101000000,
+      "supplyChange": 999996.3216641247
+    },
+    {
+      "key": "capped_burn",
+      "label": "Fixed cap + 1% transfer burn (reference)",
+      "transferVolume": 2556428.030197714,
+      "burnedFromTransfers": 25564.28030197714,
+      "burnRatePerVolume": 0.01,
+      "monthly": [
+        {
+          "month": 1,
+          "emittedThisMonth": 164400.11415525115,
+          "aprEmission": 0.1121225650977866,
+          "aprFees": 0.013640205260673206,
+          "supply": 100138835.83385327,
+          "burned": 25564.28030197714
+        },
+        {
+          "month": 2,
+          "emittedThisMonth": 164383.8787417554,
+          "aprEmission": 0.11211149237915793,
+          "aprFees": 0.013640205260673206,
+          "supply": 100303219.71259503,
+          "burned": 25564.28030197714
+        },
+        {
+          "month": 3,
+          "emittedThisMonth": 164383.8787417555,
+          "aprEmission": 0.11211149237915798,
+          "aprFees": 0.013640205260673206,
+          "supply": 100467603.59133679,
+          "burned": 25564.28030197714
+        },
+        {
+          "month": 4,
+          "emittedThisMonth": 164383.87874175538,
+          "aprEmission": 0.1121114923791579,
+          "aprFees": 0.013640205260673206,
+          "supply": 100631987.47007854,
+          "burned": 25564.28030197714
+        },
+        {
+          "month": 5,
+          "emittedThisMonth": 164383.8787417555,
+          "aprEmission": 0.11211149237915798,
+          "aprFees": 0.013640205260673206,
+          "supply": 100796371.3488203,
+          "burned": 25564.28030197714
+        },
+        {
+          "month": 6,
+          "emittedThisMonth": 164383.8787417555,
+          "aprEmission": 0.11211149237915798,
+          "aprFees": 0.013640205260673206,
+          "supply": 100960755.22756205,
+          "burned": 25564.28030197714
+        },
+        {
+          "month": 7,
+          "emittedThisMonth": 39244.77243794873,
+          "aprEmission": 0.026765337573101556,
+          "aprFees": 0.013640205260673206,
+          "supply": 101000000,
+          "burned": 25564.28030197714
+        },
+        {
+          "month": 8,
+          "emittedThisMonth": 0,
+          "aprEmission": 0,
+          "aprFees": 0.013640205260673206,
+          "supply": 101000000,
+          "burned": 25564.28030197714
+        },
+        {
+          "month": 9,
+          "emittedThisMonth": 0,
+          "aprEmission": 0,
+          "aprFees": 0.013640205260673206,
+          "supply": 101000000,
+          "burned": 25564.28030197714
+        },
+        {
+          "month": 10,
+          "emittedThisMonth": 0,
+          "aprEmission": 0,
+          "aprFees": 0.013640205260673206,
+          "supply": 101000000,
+          "burned": 25564.28030197714
+        },
+        {
+          "month": 11,
+          "emittedThisMonth": 0,
+          "aprEmission": 0,
+          "aprFees": 0.013640205260673206,
+          "supply": 101000000,
+          "burned": 25564.28030197714
+        },
+        {
+          "month": 12,
+          "emittedThisMonth": 0,
+          "aprEmission": 0,
+          "aprFees": 0.013640205260673206,
+          "supply": 101000000,
+          "burned": 25564.28030197714
+        }
+      ],
+      "emitted12m": 1025564.2803019772,
+      "totalStaked": 17595043.14,
+      "snapshotVotes": {
+        "against": 13181691.86716074,
+        "for": 29223859.634408023,
+        "quorum": 4040000
+      },
+      "supplyAfter": 101000000,
+      "supplyChange": 999996.3216641247
+    },
+    {
+      "key": "uncapped",
+      "label": "Uncapped emissions (tail inflation)",
+      "transferVolume": 2557448.4202140174,
+      "burnedFromTransfers": 0,
+      "burnRatePerVolume": 0,
+      "monthly": [
+        {
+          "month": 1,
+          "emittedThisMonth": 164400.11415525115,
+          "aprEmission": 0.1121225650977866,
+          "aprFees": 0.013640205260673206,
+          "supply": 100164400.11415525,
+          "burned": 0
+        },
+        {
+          "month": 2,
+          "emittedThisMonth": 164383.8787417554,
+          "aprEmission": 0.11211149237915793,
+          "aprFees": 0.013640205260673206,
+          "supply": 100328783.992897,
+          "burned": 0
+        },
+        {
+          "month": 3,
+          "emittedThisMonth": 164383.8787417555,
+          "aprEmission": 0.11211149237915798,
+          "aprFees": 0.013640205260673206,
+          "supply": 100493167.87163876,
+          "burned": 0
+        },
+        {
+          "month": 4,
+          "emittedThisMonth": 164383.87874175538,
+          "aprEmission": 0.1121114923791579,
+          "aprFees": 0.013640205260673206,
+          "supply": 100657551.75038052,
+          "burned": 0
+        },
+        {
+          "month": 5,
+          "emittedThisMonth": 164383.8787417555,
+          "aprEmission": 0.11211149237915798,
+          "aprFees": 0.013640205260673206,
+          "supply": 100821935.62912227,
+          "burned": 0
+        },
+        {
+          "month": 6,
+          "emittedThisMonth": 164383.8787417555,
+          "aprEmission": 0.11211149237915798,
+          "aprFees": 0.013640205260673206,
+          "supply": 100986319.50786403,
+          "burned": 0
+        },
+        {
+          "month": 7,
+          "emittedThisMonth": 164383.87874175538,
+          "aprEmission": 0.1121114923791579,
+          "aprFees": 0.013640205260673206,
+          "supply": 101150703.38660578,
+          "burned": 0
+        },
+        {
+          "month": 8,
+          "emittedThisMonth": 164383.87874175538,
+          "aprEmission": 0.1121114923791579,
+          "aprFees": 0.013640205260673206,
+          "supply": 101315087.26534754,
+          "burned": 0
+        },
+        {
+          "month": 9,
+          "emittedThisMonth": 164383.87874175562,
+          "aprEmission": 0.11211149237915806,
+          "aprFees": 0.013640205260673206,
+          "supply": 101479471.1440893,
+          "burned": 0
+        },
+        {
+          "month": 10,
+          "emittedThisMonth": 164383.87874175538,
+          "aprEmission": 0.1121114923791579,
+          "aprFees": 0.013640205260673206,
+          "supply": 101643855.02283105,
+          "burned": 0
+        },
+        {
+          "month": 11,
+          "emittedThisMonth": 164383.87874175538,
+          "aprEmission": 0.1121114923791579,
+          "aprFees": 0.013640205260673206,
+          "supply": 101808238.90157281,
+          "burned": 0
+        },
+        {
+          "month": 12,
+          "emittedThisMonth": 164383.87874175562,
+          "aprEmission": 0.11211149237915806,
+          "aprFees": 0.013640205260673206,
+          "supply": 101972622.78031456,
+          "burned": 0
+        }
+      ],
+      "emitted12m": 1972622.7803145612,
+      "totalStaked": 17595043.14,
+      "snapshotVotes": {
+        "against": 13185355.23588001,
+        "for": 29265335.41135944,
+        "quorum": 4078904.9112125826
+      },
+      "supplyAfter": 101972622.78031456,
+      "supplyChange": 1972619.1019786894
+    }
+  ],
+  "attack": {
+    "naive": {
+      "honestAgainst": 13675333.731163794,
+      "attackerFor": 20000000,
+      "passed": true,
+      "attackGas": 173408
+    },
+    "snapshot": {
+      "attackerWeight": 0,
+      "attackGas": 196920
+    }
+  },
+  "gasByFunction": {
+    "capped": {
+      "deployToken": {
+        "n": 1,
+        "mean": 2178341,
+        "min": 2178341,
+        "median": 2178341,
+        "max": 2178341
+      },
+      "deployStakingPool": {
+        "n": 1,
+        "mean": 661945,
+        "min": 661945,
+        "median": 661945,
+        "max": 661945
+      },
+      "setMinter": {
+        "n": 1,
+        "mean": 68383,
+        "min": 68383,
+        "median": 68383,
+        "max": 68383
+      },
+      "deployGovernor": {
+        "n": 1,
+        "mean": 3515834,
+        "min": 3515834,
+        "median": 3515834,
+        "max": 3515834
+      },
+      "distribute": {
+        "n": 60,
+        "mean": 56522,
+        "min": 56498,
+        "median": 56522,
+        "max": 56534
+      },
+      "delegate": {
+        "n": 60,
+        "mean": 95621,
+        "min": 95610,
+        "median": 95622,
+        "max": 95622
+      },
+      "approve": {
+        "n": 42,
+        "mean": 46458,
+        "min": 46446,
+        "median": 46458,
+        "max": 46470
+      },
+      "stake": {
+        "n": 30,
+        "mean": 192492,
+        "min": 150154,
+        "median": 192773,
+        "max": 226973
+      },
+      "transfer": {
+        "n": 198,
+        "mean": 105017,
+        "min": 104993,
+        "median": 105017,
+        "max": 105029
+      },
+      "notifyFees": {
+        "n": 12,
+        "mean": 96401,
+        "min": 66883,
+        "median": 115042,
+        "max": 132142
+      },
+      "claim": {
+        "n": 36,
+        "mean": 126480,
+        "min": 100525,
+        "median": 151484,
+        "max": 168584
+      },
+      "propose": {
+        "n": 1,
+        "mean": 68435,
+        "min": 68435,
+        "median": 68435,
+        "max": 68435
+      },
+      "castVote": {
+        "n": 60,
+        "mean": 69425,
+        "min": 68139,
+        "median": 68808,
+        "max": 88275
+      }
+    },
+    "capped_burn": {
+      "deployToken": {
+        "n": 1,
+        "mean": 2178382,
+        "min": 2178382,
+        "median": 2178382,
+        "max": 2178382
+      },
+      "deployStakingPool": {
+        "n": 1,
+        "mean": 661945,
+        "min": 661945,
+        "median": 661945,
+        "max": 661945
+      },
+      "setMinter": {
+        "n": 1,
+        "mean": 68383,
+        "min": 68383,
+        "median": 68383,
+        "max": 68383
+      },
+      "deployGovernor": {
+        "n": 1,
+        "mean": 3515834,
+        "min": 3515834,
+        "median": 3515834,
+        "max": 3515834
+      },
+      "distribute": {
+        "n": 60,
+        "mean": 58780,
+        "min": 58756,
+        "median": 58780,
+        "max": 58792
+      },
+      "delegate": {
+        "n": 60,
+        "mean": 95621,
+        "min": 95610,
+        "median": 95622,
+        "max": 95622
+      },
+      "approve": {
+        "n": 42,
+        "mean": 46458,
+        "min": 46446,
+        "median": 46458,
+        "max": 46470
+      },
+      "stake": {
+        "n": 30,
+        "mean": 196978,
+        "min": 154612,
+        "median": 197260,
+        "max": 231460
+      },
+      "transfer": {
+        "n": 198,
+        "mean": 159630,
+        "min": 159519,
+        "median": 159543,
+        "max": 176631
+      },
+      "notifyFees": {
+        "n": 12,
+        "mean": 98676,
+        "min": 69141,
+        "median": 117329,
+        "max": 134429
+      },
+      "claim": {
+        "n": 36,
+        "mean": 128752,
+        "min": 102783,
+        "median": 153771,
+        "max": 170871
+      },
+      "propose": {
+        "n": 1,
+        "mean": 68495,
+        "min": 68495,
+        "median": 68495,
+        "max": 68495
+      },
+      "castVote": {
+        "n": 60,
+        "mean": 69437,
+        "min": 68151,
+        "median": 68820,
+        "max": 88287
+      },
+      "flashLoanVote_naive": {
+        "n": 1,
+        "mean": 173408,
+        "min": 173408,
+        "median": 173408,
+        "max": 173408
+      },
+      "flashLoanVote_snapshot": {
+        "n": 1,
+        "mean": 196920,
+        "min": 196920,
+        "median": 196920,
+        "max": 196920
+      }
+    },
+    "uncapped": {
+      "deployToken": {
+        "n": 1,
+        "mean": 2178038,
+        "min": 2178038,
+        "median": 2178038,
+        "max": 2178038
+      },
+      "deployStakingPool": {
+        "n": 1,
+        "mean": 661945,
+        "min": 661945,
+        "median": 661945,
+        "max": 661945
+      },
+      "setMinter": {
+        "n": 1,
+        "mean": 68383,
+        "min": 68383,
+        "median": 68383,
+        "max": 68383
+      },
+      "deployGovernor": {
+        "n": 1,
+        "mean": 3515834,
+        "min": 3515834,
+        "median": 3515834,
+        "max": 3515834
+      },
+      "distribute": {
+        "n": 60,
+        "mean": 56522,
+        "min": 56498,
+        "median": 56522,
+        "max": 56534
+      },
+      "delegate": {
+        "n": 60,
+        "mean": 95621,
+        "min": 95610,
+        "median": 95622,
+        "max": 95622
+      },
+      "approve": {
+        "n": 42,
+        "mean": 46458,
+        "min": 46446,
+        "median": 46458,
+        "max": 46470
+      },
+      "stake": {
+        "n": 30,
+        "mean": 191474,
+        "min": 150154,
+        "median": 191720,
+        "max": 225920
+      },
+      "transfer": {
+        "n": 198,
+        "mean": 105017,
+        "min": 104993,
+        "median": 105017,
+        "max": 105029
+      },
+      "notifyFees": {
+        "n": 12,
+        "mean": 115414,
+        "min": 113989,
+        "median": 113989,
+        "max": 131089
+      },
+      "claim": {
+        "n": 36,
+        "mean": 150906,
+        "min": 150431,
+        "median": 150431,
+        "max": 167531
+      },
+      "propose": {
+        "n": 1,
+        "mean": 68459,
+        "min": 68459,
+        "median": 68459,
+        "max": 68459
+      },
+      "castVote": {
+        "n": 60,
+        "mean": 69437,
+        "min": 68151,
+        "median": 68820,
+        "max": 88287
+      }
+    }
+  },
+  "totalTx": 1511
+}

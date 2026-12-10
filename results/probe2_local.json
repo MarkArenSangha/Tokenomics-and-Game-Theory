@@ -1,0 +1,35 @@
+{
+  "network": "hardhat-prague",
+  "deployGovernor": [
+    3216435
+  ],
+  "deployToken": "VM Exception while processing transaction: reverted with reason string 'create failed'",
+  "ops0": [
+    1965078,
+    600242,
+    45517,
+    28746,
+    70499,
+    70499,
+    12001,
+    32220,
+    25186,
+    85472,
+    9300,
+    13390
+  ],
+  "ops100": [
+    1965107,
+    600242,
+    45517,
+    29004,
+    70499,
+    70499,
+    47761,
+    44080,
+    25186,
+    85930,
+    9558,
+    13648
+  ]
+}

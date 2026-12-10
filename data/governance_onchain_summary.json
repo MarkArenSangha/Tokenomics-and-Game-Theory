@@ -1,0 +1,31 @@
+{
+  "uniswap": {
+    "events": 11916,
+    "proposals": 37,
+    "median_voters": 223.0,
+    "median_turnout": 0.04788114286427867,
+    "median_top1": 0.11798972951819918,
+    "median_top10": 0.717446804268361,
+    "median_nakamoto": 7.0,
+    "max_nakamoto": 8,
+    "median_gini": 0.9422042880135034,
+    "voters_lt1UNI": 0.6322591473648875,
+    "voters_lt1000UNI": 0.909197717354817,
+    "weight_share_top1pct_voters": 0.43222802955394857,
+    "castVote_gas_median": 79856.0,
+    "castVote_cost_ETH_median": 6.9410465706288e-05,
+    "unanimous_or_90pct": 0.8108108108108109
+  },
+  "sepolia": {
+    "events": 581,
+    "contracts": 108,
+    "first": "2026-08-10",
+    "last": "2026-11-08",
+    "gas_median_all": 156197.0,
+    "gas_median_pre": 112197.0,
+    "n_pre": 265,
+    "gas_median_post": 254054.0,
+    "n_post": 316,
+    "gasprice_median_gwei": 1.500000014
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "collectedAt": "2026-11-08T12:14:56Z",
+  "method": "Read-only probes against public nodes (publicnode.com) from a browser: eth_estimateGas for contract creation, and eth_call with a state override that places GasHarness/GasProbe at a fixed address. Nothing was broadcast; no test ether used.",
+  "networks": {
+    "sepolia":  {"chainId": 11155111, "block": 12090529, "client": "reth/v2.10.0", "gasLimit": 199804689, "baseFeeGwei": 2.7e-8, "rules": "Glamsterdam (EIP-8037 state-gas reservoir, CPSB 1530)"},
+    "mainnet":  {"chainId": 1, "block": 26370086, "client": "Geth/v1.17.9", "gasLimit": 60000000, "baseFeeGwei": 0.043029148, "etherscanOracleBaseFeeGwei": 0.043611714},
+    "base":     {"chainId": 8453, "block": 54748602, "gasLimit": 40000000, "baseFeeGwei": 0.005},
+    "arbitrum": {"chainId": 42161, "block": 522363617, "baseFeeGwei": 0.020054}
+  },
+  "estimateGas_deploy": {
+    "sepolia":  {"deployToken": 14726573, "deployStakingPool": 4447158, "deployGovernor": 24685550, "ethTransferNewAccount": 207391},
+    "mainnet":  {"deployToken": 2196620,  "deployStakingPool": 668148,  "deployGovernor": 3544510,  "ethTransferNewAccount": 21000},
+    "base":     {"deployToken": 2196620,  "deployStakingPool": 668148,  "deployGovernor": 3544510,  "ethTransferNewAccount": 21000},
+    "arbitrum": {"deployToken": 2203163,  "deployStakingPool": 669694,  "deployGovernor": 3554217,  "ethTransferNewAccount": 21305}
+  },
+  "inCallGas_ops_labels": ["deployToken","deployStakingPool","setMinter","deployGovernor","distributeNewHolder","delegateFirst","delegateSecond","transferDelegated","transferToNewHolder","approve","stakeFirst","claim","unstake","propose"],
+  "inCallGas_ops_note": "GasHarness.run() with 50M call gas. On Sepolia the EIP-8037 reservoir (gas above the 2^24 per-tx cap) pays state gas for the first deployments, so indices 0-3 are NOT complete there (use estimateGas_deploy). The reservoir is exhausted during the governor deployment, so indices 4-13 include full state gas.",
+  "inCallGas_ops": {
+    "sepolia":  {"noBurn": [130376,50471,25628,9759364,116516,334459,334459,12001,120240,113106,349532,9300,13390,126459], "burn1pct": [130405,50471,25628,9759364,116774,334459,334459,135781,132100,113106,349990,9558,13648,126459]},
+    "mainnet":  {"noBurn": [1968044,600697,45328,3216692,28496,70499,70499,12001,32220,25186,85472,9300,13390,38439], "burn1pct": [1968073,600697,45328,3216692,28754,70499,70499,47761,44080,25186,85930,9558,13648,38439]},
+    "base":     "identical to mainnet",
+    "arbitrum": "identical to mainnet (L2 execution gas; L1 data fee not included)"
+  },
+  "gasPriceGwei": {"sepolia": 2.8e-8, "mainnet": 0.049524152, "base": 0.006, "arbitrum": 0.020002}
+}

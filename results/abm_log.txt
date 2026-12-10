@@ -1,0 +1,78 @@
+--------------------------------------------------------------------------------
+Tokenomics ABM — 3 regimes x 2000 paths x 180 months
+--------------------------------------------------------------------------------
+---- A_fixed_cap_halving
+   p_no_successful_attack       1.0
+   p_reached_critical_mass      0.3345
+   p_collapse_after_tipping     0.0
+   p_adoption_above_half_y15    0.3345
+   median_adoption_y15          0.0001
+   median_price_y15_vs_start    0.22945102833549566
+   median_supply_y15            114.75000000000006
+   median_staking_ratio_y15     0.06585574656206639
+   median_security_ratio_y15    439.17664917801017
+   median_security_ratio_y15_if_tipped 5.179184461776381
+   median_staking_ratio_y15_if_tipped 0.18842851156372564
+   median_price_y15_if_tipped   9.079168483852188
+---- B_reference_cap_burn_APR10
+   p_no_successful_attack       1.0
+   p_reached_critical_mass      0.9065
+   p_collapse_after_tipping     0.0
+   p_adoption_above_half_y15    0.9065
+   median_adoption_y15          0.999999999971189
+   median_price_y15_vs_start    4.876931173899124
+   median_supply_y15            124.96498771713198
+   median_staking_ratio_y15     0.24613866670540577
+   median_security_ratio_y15    5.628003239757467
+   median_security_ratio_y15_if_tipped 5.320016364140147
+   median_staking_ratio_y15_if_tipped 0.3032271714521185
+   median_price_y15_if_tipped   6.086625095025796
+---- C_sqrt_issuance_feeburn
+   p_no_successful_attack       0.986
+   p_reached_critical_mass      0.1905
+   p_collapse_after_tipping     0.0135
+   p_adoption_above_half_y15    0.1765
+   median_adoption_y15          0.0001
+   median_price_y15_vs_start    0.2397190298525505
+   median_supply_y15            109.74924345024837
+   median_staking_ratio_y15     0.16295560153532973
+   median_security_ratio_y15    1087.0450929752933
+   median_security_ratio_y15_if_tipped 7.610545551705835
+   median_staking_ratio_y15_if_tipped 0.20350289741037414
+   median_price_y15_if_tipped   11.45815627091065
+---- Sensitivity of reference design to APR target
+ apr_target  p_no_successful_attack  p_reached_critical_mass  p_collapse_after_tipping  p_adoption_above_half_y15  median_adoption_y15  median_price_y15_vs_start  median_supply_y15  median_staking_ratio_y15  median_security_ratio_y15  median_security_ratio_y15_if_tipped  median_staking_ratio_y15_if_tipped  median_price_y15_if_tipped
+       0.04                     1.0                    0.338                       0.0                      0.338                  0.0                      0.211            125.000                     0.037                    160.378                                5.893                               0.239                       7.999
+       0.06                     1.0                    0.515                       0.0                      0.515                  1.0                      0.898            124.993                     0.060                     12.984                                5.208                               0.226                       6.964
+       0.08                     1.0                    0.718                       0.0                      0.718                  1.0                      3.217            124.980                     0.144                      6.579                                5.182                               0.269                       6.455
+       0.10                     1.0                    0.888                       0.0                      0.888                  1.0                      4.292            124.962                     0.258                      5.883                                5.427                               0.334                       5.402
+       0.12                     1.0                    0.977                       0.0                      0.977                  1.0                      4.967            124.950                     0.364                      5.260                                5.165                               0.374                       5.212
+---- Yield-illusion sweep (P reach critical mass)
+regime    A_fixed_cap_halving  B_reference_cap_burn_APR10  C_sqrt_issuance_feeburn
+illusion                                                                          
+0.00                    0.170                       0.263                    0.168
+0.25                    0.247                       0.560                    0.170
+0.50                    0.347                       0.882                    0.175
+0.75                    0.408                       1.000                    0.207
+---- Outside-yield shock (Ethereum-style)
+ outside_yield  p_no_successful_attack  p_reached_critical_mass  p_collapse_after_tipping  p_adoption_above_half_y15  median_adoption_y15  median_price_y15_vs_start  median_supply_y15  median_staking_ratio_y15  median_security_ratio_y15  median_security_ratio_y15_if_tipped  median_staking_ratio_y15_if_tipped  median_price_y15_if_tipped
+          0.02                   1.000                    0.193                     0.000                      0.193                  0.0                      0.223            118.200                     0.607                   4046.531                               16.522                               0.709                       8.316
+          0.04                   0.988                    0.190                     0.008                      0.180                  0.0                      0.240            109.731                     0.163                   1087.310                                5.678                               0.207                       8.299
+          0.06                   0.963                    0.162                     0.037                      0.125                  0.0                      0.246            106.945                     0.075                    500.148                                5.766                               0.092                      12.997
+          0.08                   0.915                    0.170                     0.085                      0.085                  0.0                      0.249            105.524                     0.043                    288.295                                5.811                               0.054                       2.213
+---- closed form
+   eth_issuance_apr_at_44M                    0.0250
+   eth_annual_issuance_at_44M                 1,104,362.2273
+   eth_equilibrium_staked_if_r_4pct           17,284,806.2500
+   eth_equilibrium_staked_if_r_2pct           69,139,225.0000
+   reserve_runway_years_APR10_s40             6.2500
+   reserve_runway_years_APR10_s60             4.1667
+   fee_revenue_needed_pct_mcap_APR10_s40      0.0400
+---- Bitcoin security budget
+ year  subsidy  fee_multiplier_to_hold_budget  price_multiplier_if_fees_flat
+ 2026     3.12                           1.00                           1.00
+ 2028     1.56                          95.20                           1.99
+ 2032     0.78                         142.30                           3.94
+ 2036     0.39                         165.84                           7.71
+ 2040     0.20                         177.62                          14.83
+saved results/abm_results.json
