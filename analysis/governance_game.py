@@ -1,7 +1,11 @@
 # ---- Governance game: rational (Downsian) voting calibrated to Uniswap on-chain votes ----
 # A holder with weight w votes iff  p_pivotal * w * B + e  >  c   (c = gas cost, e = expressive benefit)
-import json, numpy as np, pandas as pd
-exec(open('analysis/governance_onchain.py').read().split("SUPPLY = ")[0])   # reuse loader -> `uni`
+import json, os, sys
+import numpy as np, pandas as pd
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from governance_onchain import load_uniswap
+
+uni = load_uniswap()
 
 ETH_USD = 2233.0                      # Wolfram|Alpha, 6 Nov 2026
 gas = uni.gasUsed.median(); gp_now = 0.0436e-9   # mainnet base fee today (Etherscan gas oracle), ETH/gas

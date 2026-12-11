@@ -187,22 +187,7 @@ ax.legend(h1 + h2, l1 + l2, loc="upper right", fontsize=9.5)
 ax.set_title("Regime B: the 10% reward reserve runs dry after about three years", fontsize=11)
 save(fig, "fig_subsidy_runway.png")
 
-# 6. Reward-rate sensitivity for regime B
-sens = abm["sensitivity"]
-fig, ax = plt.subplots(figsize=(6.4, 3.8))
-apr = [100 * r["apr_target"] for r in sens]
-ax.plot(apr, [100 * r["p_reached_critical_mass"] for r in sens], color=ORANGE, marker="s", ls="--", ms=6, lw=1.6, label="Runs reaching critical mass")
-ax.plot(apr, [100 * r["median_staking_ratio_y15"] for r in sens], color=BLUE, marker="o", ms=6, lw=1.6, label="Median staking ratio, year 15")
-ax.set_xlabel("Staking reward promised by regime B, % a year")
-ax.set_ylabel("Share")
-ax.set_ylim(0, 105)
-pct(ax)
-ax.xaxis.set_major_formatter(matplotlib.ticker.FormatStrFormatter("%g%%"))
-ax.legend(loc="upper left", fontsize=9.5)
-ax.set_title("Higher promised rewards buy faster adoption", fontsize=11)
-save(fig, "fig_reward_sensitivity.png")
-
-# 7. Governance concentration in Uniswap (paper Fig. 2)
+# 6. Governance concentration in Uniswap (paper Fig. 2)
 gov = [r for r in load_csv(os.path.join(DATA, "uniswap_per_proposal.csv")) if int(r["proposal"]) >= 65]
 import datetime as dt
 dates = [dt.date.fromisoformat(r["date"]) for r in gov]
@@ -221,23 +206,7 @@ fig.suptitle("Uniswap governance, proposals 65–102 (paper Fig. 2)", fontsize=1
 fig.tight_layout()
 save(fig, "fig_governance_concentration.png")
 
-# 8. Rational voting: share of votes below the stake at which voting pays (analysis/governance_game.py)
-gg = load_json(os.path.join(RES, "governance_game.json"))
-share_lt1 = [100 * float(r["share_lt1"]) for r in gov]
-fig, ax = plt.subplots(figsize=(6.4, 3.6))
-ax.plot(dates, share_lt1, color=PURPLE, marker="^", ms=5, lw=1.3, ls="-.", label="Votes carrying less than 1 UNI")
-ax.axhline(100 * gg["share_voters_below_wstar_B0.01_p0.01"], color=ORANGE, ls="--", lw=1.4,
-           label=f"Below the rational threshold ({gg['wstar_UNI_B0.01_p0.01']:.0f} UNI), proposal {gg['proposal']}")
-ax.set_ylabel("Share of votes cast")
-ax.set_ylim(0, 100)
-pct(ax)
-ax.xaxis.set_major_formatter(matplotlib.dates.DateFormatter("%b\n%Y"))
-ax.xaxis.set_major_locator(matplotlib.dates.MonthLocator(bymonth=(1, 7)))
-ax.legend(loc="lower right", fontsize=9.5)
-ax.set_title("Small holders vote although gas outweighs their influence", fontsize=11)
-save(fig, "fig_rational_voting.png")
-
-# 9. Flash-loan attack: naive vs snapshot governor (contracts/VoteAttacker.sol)
+# 7. Flash-loan attack: naive vs snapshot governor (contracts/VoteAttacker.sol)
 att = results["attack"]
 fig, ax = plt.subplots(figsize=(6.4, 3.4))
 honest = att["naive"]["honestAgainst"] / 1e6
@@ -255,7 +224,7 @@ ax.legend(loc="upper right", fontsize=9.5)
 ax.set_title("Flash-loan attack with 20M borrowed tokens", fontsize=11)
 save(fig, "fig_flash_loan_attack.png")
 
-# 10. Bitcoin fee gap: fee or price growth needed to hold the security budget
+# 8. Bitcoin fee gap: fee or price growth needed to hold the security budget
 btc = abm["btc"]
 fig, ax = plt.subplots(figsize=(6.4, 3.6))
 yrs = [r["year"] for r in btc][1:]
