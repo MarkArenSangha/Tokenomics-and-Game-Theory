@@ -32,10 +32,12 @@ analysis/
   governance_onchain.py Uniswap Governor Bravo + Sepolia VoteCast logs -> turnout, Gini, Nakamoto coefficient
   governance_game.py    rational-voting threshold, quadratic weighting, flash-loan vs snapshot attack cost
   tokenomics_model.py   agent-based Monte Carlo (2,000 paths x 15 years x 3 regimes) + sensitivity runs
+  make_figures.py       draws the charts in figures/ from results/ and data/
 data/
   raw/                  Etherscan getLogs responses (gzipped): 11,916 Uniswap votes, 581 Sepolia votes
   uniswap_per_proposal.csv, governance_onchain_summary.json
 results/                all outputs quoted in the paper (JSON/CSV/PNG)
+figures/                charts of every simulation and data result (made by analysis/make_figures.py)
 ```
 
 ## Reproduce
@@ -49,9 +51,47 @@ pip install numpy pandas matplotlib
 python3 analysis/governance_onchain.py
 python3 analysis/governance_game.py
 python3 analysis/tokenomics_model.py
+python3 analysis/make_figures.py   # draws every chart below into figures/
 ```
 
 To deploy for real on Sepolia: `SEPOLIA_KEY=0x... npx hardhat run scripts/simulate.js --network sepolia`.
+
+## Figures
+
+All charts are drawn by `analysis/make_figures.py` from the files in `results/` and `data/`.
+
+### Token supply: the cap cliff (contract simulation)
+![Staking yield by month under each regime](figures/fig_cap_cliff.png)
+
+### Usage costs under Glamsterdam (live-node gas estimates)
+![Gas on Sepolia relative to mainnet](figures/fig_gas_glamsterdam.png)
+
+### Incentives: the staking equilibrium (closed form and agent model)
+![Share staked against the return on other investments](figures/fig_staking_equilibrium.png)
+
+### Network effects: subsidies work through illusion (agent model, paper Fig. 1)
+![Runs reaching critical mass by share of users ignoring dilution](figures/fig_critical_mass_illusion.png)
+
+### Sustainability of the subsidy (agent model, regime B median path)
+![Regime B staking ratio and supply growth over 15 years](figures/fig_subsidy_runway.png)
+
+### Reward-rate sensitivity (agent model, regime B)
+![Critical mass and staking ratio by promised reward](figures/fig_reward_sensitivity.png)
+
+### Median paths of all three regimes (agent model)
+![Adoption, staking, supply growth and security ratio](results/abm_paths.png)
+
+### Governance concentration in Uniswap (on-chain data, paper Fig. 2)
+![Voters needed for a majority and largest voter's share](figures/fig_governance_concentration.png)
+
+### The voting game (on-chain data and rational-voting threshold)
+![Share of votes below 1 UNI and below the rational threshold](figures/fig_rational_voting.png)
+
+### Flash-loan attack (contract simulation)
+![Naive versus snapshot governor under a flash-loan attack](figures/fig_flash_loan_attack.png)
+
+### Bitcoin's fee gap (closed form)
+![Fee or price growth needed to hold Bitcoin's security budget](figures/fig_bitcoin_fee_gap.png)
 
 ## Key results
 
